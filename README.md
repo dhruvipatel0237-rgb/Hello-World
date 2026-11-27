@@ -2,6 +2,6 @@
 
 int main()
 {
-    printf("Welcome to C Programming");
+    printf("Welcome");
     return 0;
 }
